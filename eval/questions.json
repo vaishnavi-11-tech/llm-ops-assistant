@@ -1,0 +1,34 @@
+[
+  {
+    "question": "When should a duplicate charge be removed?",
+    "expected_doc": "duplicate-charge"
+  },
+  {
+    "question": "What reason code goes on a duplicate charge correction?",
+    "expected_doc": "duplicate-charge"
+  },
+  {
+    "question": "Why skip accounts that are in collections?",
+    "expected_doc": "collections-skip"
+  },
+  {
+    "question": "What if the collections indicator is null?",
+    "expected_doc": "collections-skip"
+  },
+  {
+    "question": "Can I put main cycle and rerun accounts in one file?",
+    "expected_doc": "rerun-versus-cycle"
+  },
+  {
+    "question": "When do I stop automation after a rerun still fails?",
+    "expected_doc": "rerun-versus-cycle"
+  },
+  {
+    "question": "What happens if I reuse a mass change request id?",
+    "expected_doc": "failed-mass-change"
+  },
+  {
+    "question": "Which error codes are row-level failures?",
+    "expected_doc": "failed-mass-change"
+  }
+]
